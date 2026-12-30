@@ -1,26 +1,40 @@
-Neuroimaging Data Analysis
+EEG-Based Eye State Classification
 
-About
+Overview
 
-A self-directed learning project exploring neuroimaging and neuroscience data analysis using Python.
+A neuroscience and machine learning project exploring whether EEG (Electroencephalography) signals can be used to classify eye states (open or closed).
 
-Objectives
+Research Question
 
-* Learn the Brain Imaging Data Structure (BIDS).
-* Explore neuroscience datasets using Pandas.
-* Perform basic data quality control.
-* Visualize and interpret data.
-* Develop reproducible data-analysis workflows.
+Can machine learning models distinguish between eyes-open and eyes-closed states using EEG recordings?
 
-Tools
+Dataset
+
+UCI EEG Eye State Dataset.
+
+Technologies
 
 * Python
-* Jupyter Notebook
 * Pandas
 * NumPy
 * Matplotlib
-* Git and GitHub
+* Scikit-learn
+* Jupyter Notebook
+
+Methodology
+
+1. EEG data exploration
+2. Data preprocessing
+3. Exploratory data analysis
+4. Machine learning model development
+5. Model evaluation and comparison
+6. Results visualization
+
+Models
+
+* Logistic Regression
+* Random Forest
 
 Project Status
 
-Currently in progress.
+In progress.
